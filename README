@@ -1,0 +1,25 @@
+🃏 Mini Game Yu-Gi-Oh! – Desafio DIO
+Projeto desenvolvido durante o Desafio de Projeto da Digital Innovation One (DIO), inspirado no universo de Yu-Gi-Oh!. O jogo simula um duelo entre jogador e computador, utilizando HTML, CSS e JavaScript puro para criar uma experiência interativa baseada na mecânica de Pedra, Papel e Tesoura.
+
+🎯 Objetivo
+Reforçar conceitos essenciais de manipulação do DOM, lógica de programação e interatividade em JavaScript, criando um mini game temático com cartas e efeitos visuais.
+
+✨ Funcionalidades
+🖼 Exibição de 5 cartas para o jogador e para o computador
+
+📜 Atributos das cartas: nome, tipo e imagem
+
+⚔ Sistema de vitória baseado em vantagem entre tipos (Rock, Paper, Scissors)
+
+💥 Efeitos visuais e sonoros para vitória e derrota
+
+📊 Contador de pontuação em tempo real
+
+🔄 Botão para nova rodada
+
+🛠 Tecnologias Utilizadas
+HTML5 – Estrutura do jogo
+
+CSS3 – Estilização e responsividade
+
+JavaScript (Vanilla) – Lógica e interatividade
